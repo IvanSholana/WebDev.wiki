@@ -9,19 +9,20 @@ Dapat dilihat dari gambar di atas, sebuah element HTML terdiri dari :
   atribut yang berbeda-beda.
 * Isi Tag / Content, isi tag atau content merupakan konten yang akan ditampilkan di dalam website. Tampilan dari isi konten ditentukan oleh tag name dan 
   atribut dari elemennya. 
+
 Dalam HTML terdapat sebuah template default yang atau struktur template yang harus dituliskan ketika hendak melakukan web programming menggunakan html. Template tersebut disebut dengan `boilerplate`, struktur dari `boilerplate` dapat dilihat pada gamabr di bawah ini : 
 ``````HTML
 <!DOCTYPE html> <!-- Mengingformasikan bahwa HTML yang digunakan adalah HTML versi 5 -->
 <html lang="en"> <!-- Mengingformasikan bahwa bahasa dari konten element menggunakan bahasa inggris -->
-	<head>
-    	<meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta http-equiv="X-UA-Compatible" content="ie=edge">
-        <title>HTML 5 Boilerplate</title>
-        <link rel="stylesheet" href="style.css">
+	<head> <!-- Merupakan bagian yang menyimpan informasi dari website namun tidak ditampilkan di web browser -->
+    	<meta charset="UTF-8"> <!-- Menginformasikan versi character yang digunakan -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Mengatur ukuran dari tampilan awal website pada web browser -->
+        <meta http-equiv="X-UA-Compatible" content="ie=edge"> <!-- Memastikan bahwa website compatible dengan internet explore -->
+        <title>HTML 5 Boilerplate</title> <!-- Memberikan judul dari website pada tab browser -->
+        <link rel="stylesheet" href="style.css"> <!-- Menghubungkan file html dengan file lain -->
 	</head>
-    <body>
-    	<script src="index.js"></script>
+    <body> <!-- Merupakan awal area dari seluruh content element yang akan ditampilkan di dalam website melalui browser -->
+    	<script src="index.js"></script> <!-- Menghubungkan file html dengan file javascript -->
     </body>
 </html>
 ``````
