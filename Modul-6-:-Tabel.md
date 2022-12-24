@@ -87,3 +87,4 @@ Hasil :
 
 ![image](https://user-images.githubusercontent.com/94579033/209417287-4166b629-12d0-44b6-8ee6-6733feddbdb4.png)
 
+##Tabel Sebagai Layout
