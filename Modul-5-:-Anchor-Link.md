@@ -24,3 +24,31 @@ Berikut merupakan kode HTML dari Anchor Link :
 Hasil : 
 
 ![image](https://user-images.githubusercontent.com/94579033/209414913-9f30c1ac-48a8-4004-9142-7fa93b0dfa12.png)
+
+Selain pada teks, anchor link dapat diselipkan di dalam gambar : 
+
+``````HTML
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p>Klik tautan ini bosqueee : <a href="#">www.linkbagus.com</a></p>
+    <p>
+      gambar ini bisa diklik loh bosqueee :
+      <a href="www.google.com"
+        ><img src="./PngItem_1842460.png" alt="link gambar"
+      /></a>
+    </p>
+  </body>
+</html>
+``````
+
+Hasil : 
+
+![image](https://user-images.githubusercontent.com/94579033/209414975-e522eeb0-301f-4f05-acb3-ebd57755c947.png)
+
