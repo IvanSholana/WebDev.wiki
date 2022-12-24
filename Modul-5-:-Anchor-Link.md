@@ -52,3 +52,55 @@ Hasil :
 
 ![image](https://user-images.githubusercontent.com/94579033/209414975-e522eeb0-301f-4f05-acb3-ebd57755c947.png)
 
+Pada `src` kita juga dapat mengisikan path dari file html lain pada device kita : 
+
+KODE HTML PAGE 1 : 
+``````HTML
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./PngItem_1842460.png" />
+    <title>My First Website</title>
+  </head>
+  <body>
+    <center>
+      <h1>INI PAGE PERTAMA BOSQUEEEEE</h1>
+      <a href="page2.html">KLIK UNTUK KE PAGE KEDUA</a>
+    </center>
+  </body>
+</html>
+``````
+
+KODE HTML PAGE 2 :
+
+``````HTML
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <center>
+      <h1>INI PAGE KEDUA BOSQUEEEEEEEE</h1>
+      <a href="index.html">BALIK KE PAGE PERTAMA</a>
+    </center>
+  </body>
+</html>
+`````` 
+
+Hasil page pertama : 
+
+![image](https://user-images.githubusercontent.com/94579033/209416456-893b3cdb-3268-4984-ba56-d23b64508505.png)
+
+Ketika achor link pada page pertama diklik maka page kedua akan terbuka dan sebaliknya : 
+
+![image](https://user-images.githubusercontent.com/94579033/209416473-7902e404-15b3-42f2-a11f-1974f47dcdd9.png)
+
+
+
